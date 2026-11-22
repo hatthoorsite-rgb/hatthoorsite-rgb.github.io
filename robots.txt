@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://hatthoorsite-rgb-github-io.pages.dev/sitemap.xml
