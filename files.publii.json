@@ -92,7 +92,7 @@
     {
         "path": "/authors/priscilla-m-stewart/index.html",
         "type": "file",
-        "md5": "56a961eec95dc1b7b1c5e6cd6566bcac"
+        "md5": "a6b8314e981364e6467b77334d454659"
     },
     {
         "path": "authors/priscilla-m-stewart/page",
@@ -107,12 +107,12 @@
     {
         "path": "/authors/priscilla-m-stewart/page/2/index.html",
         "type": "file",
-        "md5": "bf795b0999a5cad43216e43ef55d6518"
+        "md5": "4d475a02fe3528d83ffec42f696c150b"
     },
     {
         "path": "cedar-lined-storage-chests-natural-protection-and-elegant-organization-for-your-home.html",
         "type": "file",
-        "md5": "3a79053c5d0064bc162964af75338e96"
+        "md5": "5f302f94fa2614dad3dfcaee80cd45da"
     },
     {
         "path": "contact-us.html",
@@ -122,32 +122,37 @@
     {
         "path": "fabric-toy-chests-with-lids-stylish-and-practical-storage-for-every-home.html",
         "type": "file",
-        "md5": "2929c1e94bca35c941636a4dcf2f1fef"
+        "md5": "19f830d41d02d937f5c5f17bb4e59bbb"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "1d94aac8e823dab74b98df8e10786f18"
+        "md5": "8777dfa1847f28fdf803877571b8f19f"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "bed8f98bd5981b55965b65e46f0e44ab"
+        "md5": "4a80d76ce4bdf681b0bec038876ddc62"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "7496ab2cf45502b1ea901fc9fa883642"
+        "md5": "07ee63eb2b26669a5c5b48d5904ceda0"
+    },
+    {
+        "path": "large-wooden-storage-trunks-spacious-and-stylish-storage.html",
+        "type": "file",
+        "md5": "f8e56cb6d016458739c79bc93fa744a6"
     },
     {
         "path": "large-wooden-storage-trunks-spacious-organization-with-timeless-style-and-natural-beauty.html",
         "type": "file",
-        "md5": "74f1ebab3dbf2e8e7a54e69af9c87540"
+        "md5": "db8ea311e3e22211c05e05ba6cd958eb"
     },
     {
         "path": "long-upholstered-footboards-elegant-bedroom-finishes-with-comfort-and-timeless-style.html",
         "type": "file",
-        "md5": "46776d3709b49940a187a090bc11756c"
+        "md5": "37909809d58ab6b60b70e1ffa5a28009"
     },
     {
         "path": "media",
@@ -608,6 +613,306 @@
         "path": "/media/posts/15/responsive/i-2026-11-22T232813.453-xs.webp",
         "type": "file",
         "md5": "9b5ac2c7ad132941aed143f66dfc07ed"
+    },
+    {
+        "path": "media/posts/16",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-01T225157.135.webp",
+        "type": "file",
+        "md5": "96e295e61668305a881352c02e36dc3a"
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-01T225206.789.webp",
+        "type": "file",
+        "md5": "5c79acb4df25b2dc5447dab2ee3b9b7c"
+    },
+    {
+        "path": "media/posts/16/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-2xl.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-lg.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-md.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-sm.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-sm2.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-xl.webp",
+        "type": "file",
+        "md5": "49d2cb81cc7aafe3eafda6e15edf1e05"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225157.135-xs.webp",
+        "type": "file",
+        "md5": "8073c7b4a7d7b8756dc5e454b2ff3173"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225206.789-lg.webp",
+        "type": "file",
+        "md5": "e63c5374fce3e78aedefa5982adae162"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225206.789-md.webp",
+        "type": "file",
+        "md5": "e63c5374fce3e78aedefa5982adae162"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225206.789-sm.webp",
+        "type": "file",
+        "md5": "e63c5374fce3e78aedefa5982adae162"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T225206.789-xs.webp",
+        "type": "file",
+        "md5": "e6127a85ee4a5926f9808e299e83b356"
+    },
+    {
+        "path": "media/posts/17",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-01T225703.415.webp",
+        "type": "file",
+        "md5": "f32ae95a2c293c3e866257fb96ddbd70"
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-01T225708.396.webp",
+        "type": "file",
+        "md5": "9a694bb490199d6d99a659fee290d92b"
+    },
+    {
+        "path": "media/posts/17/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225703.415-lg.webp",
+        "type": "file",
+        "md5": "caa6e1675e10b1f66a296d9a3e8583de"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225703.415-md.webp",
+        "type": "file",
+        "md5": "caa6e1675e10b1f66a296d9a3e8583de"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225703.415-sm.webp",
+        "type": "file",
+        "md5": "caa6e1675e10b1f66a296d9a3e8583de"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225703.415-xs.webp",
+        "type": "file",
+        "md5": "960e2924b284a144ec331002d61267c5"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-2xl.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-lg.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-md.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-sm.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-sm2.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-xl.webp",
+        "type": "file",
+        "md5": "0b4e8274ece256a17e750f4be1cc81d8"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-01T225708.396-xs.webp",
+        "type": "file",
+        "md5": "f8f5c2ef4d939468dc45bd0b9fa4a23c"
+    },
+    {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-01T230145.825.webp",
+        "type": "file",
+        "md5": "784ee344b515a3d3c0a41a1b2e10b3c7"
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-01T230151.818.webp",
+        "type": "file",
+        "md5": "bd0b611c875a0b86a2d1285b2611eb32"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230145.825-lg.webp",
+        "type": "file",
+        "md5": "fda98824b3e441d0362c987c42dcb2d1"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230145.825-md.webp",
+        "type": "file",
+        "md5": "fda98824b3e441d0362c987c42dcb2d1"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230145.825-sm.webp",
+        "type": "file",
+        "md5": "fda98824b3e441d0362c987c42dcb2d1"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230145.825-xs.webp",
+        "type": "file",
+        "md5": "7c2b21bb1840787dfadd855b2cab81d5"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-2xl.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-lg.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-md.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-sm.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-sm2.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-xl.webp",
+        "type": "file",
+        "md5": "1bca9b28cefad3fcec832496bd9777a0"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-01T230151.818-xs.webp",
+        "type": "file",
+        "md5": "286600e8b955dbb70cfe7ad83e447f72"
+    },
+    {
+        "path": "media/posts/19",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-01T230425.857.webp",
+        "type": "file",
+        "md5": "4ac9d870dee01c3dae799302eb977d0b"
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-01T230433.842.webp",
+        "type": "file",
+        "md5": "3bbdcb52c0c966af1354f92c420b3ba8"
+    },
+    {
+        "path": "media/posts/19/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230425.857-lg.webp",
+        "type": "file",
+        "md5": "c97b7f26403213f221336672d2b26748"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230425.857-md.webp",
+        "type": "file",
+        "md5": "c97b7f26403213f221336672d2b26748"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230425.857-sm.webp",
+        "type": "file",
+        "md5": "c97b7f26403213f221336672d2b26748"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230425.857-xs.webp",
+        "type": "file",
+        "md5": "59a31c1ac0d2d50717c3acecb56a887d"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-2xl.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-lg.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-md.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-sm.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-sm2.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-xl.webp",
+        "type": "file",
+        "md5": "23a3773d1b1ee1e5f7610c845d54012b"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-01T230433.842-xs.webp",
+        "type": "file",
+        "md5": "9c9afb4ee8bb0b32cc580cf9aaf00e61"
     },
     {
         "path": "media/posts/4",
@@ -1107,7 +1412,7 @@
     {
         "path": "padded-dressing-stools-comfortable-seating-and-elegant-style-for-modern-bedrooms.html",
         "type": "file",
-        "md5": "22ee6bda582ab8e10bed62dd9953cf7c"
+        "md5": "35673669882475448536f9c45a4cf6e3"
     },
     {
         "path": "page",
@@ -1122,7 +1427,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "bfab13544a98f3bb8d229fd2242b5434"
+        "md5": "8f0fb81cc8689d4b6d8792d061477282"
     },
     {
         "path": "privacy-policy.html",
@@ -1137,17 +1442,17 @@
     {
         "path": "round-velvet-bedroom-stools-elegant-seating-with-soft-texture-and-timeless-appeal.html",
         "type": "file",
-        "md5": "caaa377cd5ba4a8024fd38bb71461917"
+        "md5": "4aee9a8ba9d668f3ef578d6eea3e3be5"
     },
     {
         "path": "rustic-wooden-hope-chests-timeless-craftsmanship-and-practical-storage-for-your-home.html",
         "type": "file",
-        "md5": "290724cfe5d48781486243bfa0ab814f"
+        "md5": "e24084d5001ae80c2da2b088d3599a5d"
     },
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "324bf26894e00f1d9b4a45dbfbc180a8"
+        "md5": "5711db261949e628a53c54c2d853c992"
     },
     {
         "path": "sitemap.xsl",
@@ -1155,9 +1460,14 @@
         "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
     },
     {
+        "path": "solid-wood-blanket-chests-timeless-storage-and-natural-beauty-for-every-bedroom.html",
+        "type": "file",
+        "md5": "0af035771d4d6a6c9a5a9a28ca7c8ab5"
+    },
+    {
         "path": "solid-wood-blanket-chests-timeless-storage-and-natural-elegance-for-every-home.html",
         "type": "file",
-        "md5": "9893bf06c3997b497ba0434077637f30"
+        "md5": "959a8d1d56fe871869c06b69e862c900"
     },
     {
         "path": "tags",
@@ -1182,7 +1492,7 @@
     {
         "path": "/tags/end-of-bed-storage-benches/index.html",
         "type": "file",
-        "md5": "2c86587bcdc020273de0a5d995a5721b"
+        "md5": "d6d507a12db5f15d92aa16c47c802a34"
     },
     {
         "path": "tags/fabric-toy-chests-with-lids",
@@ -1197,7 +1507,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "985aea957d2380bc75b1de813e8f182f"
+        "md5": "6c999d033ca07a9ef8d687966772cb6c"
     },
     {
         "path": "tags/large-wooden-storage-trunks",
@@ -1207,7 +1517,7 @@
     {
         "path": "/tags/large-wooden-storage-trunks/index.html",
         "type": "file",
-        "md5": "bbf4c67ffcbe65e5844970eabe7b02c6"
+        "md5": "8edb2f311a20518dc9a9217e625c95a0"
     },
     {
         "path": "tags/long-upholstered-footboards",
@@ -1257,7 +1567,7 @@
     {
         "path": "/tags/solid-wood-blanket-chests/index.html",
         "type": "file",
-        "md5": "1a0ec42ce7521d838ba21e9565f70084"
+        "md5": "483e102565216edd7f84579d84ca45e3"
     },
     {
         "path": "tags/toy-and-storage-trunks",
@@ -1267,7 +1577,7 @@
     {
         "path": "/tags/toy-and-storage-trunks/index.html",
         "type": "file",
-        "md5": "d093ff318643dc97d82c62b8d0e05dbf"
+        "md5": "4f5c2b2a9eef08df3edc9ca4a603ec7a"
     },
     {
         "path": "tags/tufted-end-of-bed-benches",
@@ -1277,7 +1587,7 @@
     {
         "path": "/tags/tufted-end-of-bed-benches/index.html",
         "type": "file",
-        "md5": "6b3e334986d992d8760e412ef85ddc9b"
+        "md5": "c18303c0e446c7019eae2dc481e91ae8"
     },
     {
         "path": "tags/tufted-vanity-bedroom-stools",
@@ -1287,7 +1597,7 @@
     {
         "path": "/tags/tufted-vanity-bedroom-stools/index.html",
         "type": "file",
-        "md5": "7d4224ff04c4f372715db5fa3c093135"
+        "md5": "6e7e01e0b975fb76377afdadff35148f"
     },
     {
         "path": "tags/upholstered-bedroom-stools",
@@ -1297,7 +1607,7 @@
     {
         "path": "/tags/upholstered-bedroom-stools/index.html",
         "type": "file",
-        "md5": "4305767fd17d516e9e78830c7f77c15d"
+        "md5": "cb207abec864ac1938cfe02ff2d22ba2"
     },
     {
         "path": "tags/velvet-bedroom-storage-benches",
@@ -1327,26 +1637,36 @@
     {
         "path": "/tags/wooden-blanket-chests/index.html",
         "type": "file",
-        "md5": "96a83465bc365ba5d1ca362769b7d9e7"
+        "md5": "5a94f62fdcedc48ea7ab71ff47758f75"
     },
     {
         "path": "tufted-end-of-bed-benches-elegant-bedroom-seating-with-stylish-storage-and-comfort.html",
         "type": "file",
-        "md5": "43824fc3a76797ddcf63e8d70ee9511e"
+        "md5": "33026a9e7615578c5bcd6f6257f23730"
+    },
+    {
+        "path": "tufted-end-of-bed-benches-elegant-comfort-and-practical-bedroom-storage.html",
+        "type": "file",
+        "md5": "bf92c8a09395b925302c7f77580db47d"
     },
     {
         "path": "tufted-vanity-bedroom-stools-elegant-seating-and-timeless-bedroom-style.html",
         "type": "file",
-        "md5": "0da349667a30f8b42294a482bed7c4dc"
+        "md5": "2a246964ce2aea34234646fdcb3c8192"
+    },
+    {
+        "path": "tufted-vanity-bedroom-stools-elegant-seating-for-a-stylish-dressing-area.html",
+        "type": "file",
+        "md5": "5ca9d2a8843001a880806ffb73e549a4"
     },
     {
         "path": "velvet-bedroom-storage-benches-luxurious-style-and-practical-storage-for-elegant-bedrooms.html",
         "type": "file",
-        "md5": "9bff754a89b2528a3a90f0db51cf8de7"
+        "md5": "96fc3524f425d8226add0b9fcea96b49"
     },
     {
         "path": "vintage-trunk-boxes-timeless-storage-with-classic-character-and-elegant-style.html",
         "type": "file",
-        "md5": "a419290569eb83203fe94b3d75b66c8c"
+        "md5": "7f9ec9d0e9ab8c4cd8062f4475394566"
     }
 ]
